@@ -61,14 +61,6 @@
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Alexandre-Santos-Lima&theme=react-dark&bg_color=0a0e17&color=00BCD4&line=0d47a1&point=00BCD4&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-<div align="center">
-
 [![Instagram](https://img.shields.io/badge/Instagram-0a0e17?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/alexandreslima.oficial/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0e17?style=for-the-badge&logo=linkedin&logoColor=0077B5)](https://www.linkedin.com/in/alexandreslima-oficial/)
 [![Gmail](https://img.shields.io/badge/Gmail-0a0e17?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:santos12ddt@gmail.com)
